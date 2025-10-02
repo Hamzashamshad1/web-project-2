@@ -2,8 +2,10 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width= , initial-scale=1.0" />
-    <title>Document</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Color Palette Generator</title>
+
+    <!-- Font Awesome for icons -->
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
@@ -11,66 +13,76 @@
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
     />
+
+    <!-- ✅ Your CSS file -->
     <link rel="stylesheet" href="style.css" />
   </head>
+
   <body>
     <div class="container">
-      <h1>color palette generator</h1>
+      <h1>Color Palette Generator</h1>
       <button id="generate patellete">
         <i class="fas fa-sync-alt"></i>
-        generate patellete
+        Generate Palette
       </button>
 
-      <div class="palettecontainer">
-        <div class="colorbox">
-          <div class="color" style="background-color: #e1f5fe"></div>
-          <div class="colorinfo">
-            <span class="hexvalue"> #e1f5fe </span>
-            <i class="far fa-copy copy-btn" title="copy to clipboard"></i>
+      <!-- ✅ Palette wrapper -->
+      <div class="palettes">
+
+        <div class="palettecontainer">
+          <div class="colorbox">
+            <div class="color" style="background-color: #e1f5fe"></div>
+            <div class="colorinfo">
+              <span class="hexvalue">#e1f5fe</span>
+              <i class="far fa-copy copy-btn" title="copy to clipboard"></i>
+            </div>
           </div>
         </div>
-      </div>
 
-
-
-       <div class="palettecontainer">
-        <div class="colorbox">
-          <div class="color" style="background-color: #e1f5fe"></div>
-          <div class="colorinfo">
-            <span class="hexvalue"> #e1f5fe </span>
-            <i class="far fa-copy copy-btn" title="copy to clipboard"></i>
+        <div class="palettecontainer">
+          <div class="colorbox">
+            <div class="color" style="background-color: #ffb6b9"></div>
+            <div class="colorinfo">
+              <span class="hexvalue">#ffb6b9</span>
+              <i class="far fa-copy copy-btn" title="copy to clipboard"></i>
+            </div>
           </div>
         </div>
-      </div>
 
-
-
-       <div class="palettecontainer">
-        <div class="colorbox">
-          <div class="color" style="background-color: #e1f5fe"></div>
-          <div class="colorinfo">
-            <span class="hexvalue"> #e1f5fe </span>
-            <i class="far fa-copy copy-btn" title="copy to clipboard"></i>
+        <div class="palettecontainer">
+          <div class="colorbox">
+            <div class="color" style="background-color: #bbded6"></div>
+            <div class="colorinfo">
+              <span class="hexvalue">#bbded6</span>
+              <i class="far fa-copy copy-btn" title="copy to clipboard"></i>
+            </div>
           </div>
         </div>
-      </div>
 
-
-
-
-       <div class="palettecontainer">
-        <div class="colorbox">
-          <div class="color" style="background-color: #e1f5fe"></div>
-          <div class="colorinfo">
-            <span class="hexvalue"> #e1f5fe </span>
-            <i class="far fa-copy copy-btn" title="copy to clipboard"></i>
+        <div class="palettecontainer">
+          <div class="colorbox">
+            <div class="color" style="background-color: #fae3d9"></div>
+            <div class="colorinfo">
+              <span class="hexvalue">#fae3d9</span>
+              <i class="far fa-copy copy-btn" title="copy to clipboard"></i>
+            </div>
           </div>
         </div>
-      </div> 
+
+        <div class="palettecontainer">
+          <div class="colorbox">
+            <div class="color" style="background-color: #61c0bf"></div>
+            <div class="colorinfo">
+              <span class="hexvalue">#61c0bf</span>
+              <i class="far fa-copy copy-btn" title="copy to clipboard"></i>
+            </div>
+          </div>
+        </div>
+
+      </div> <!-- end palettes -->
     </div>
 
-    <script>
-      src = "script.js";
-    </script>
+    <!-- ✅ Correct JS linking -->
+    <script src="script.js"></script>
   </body>
 </html>
